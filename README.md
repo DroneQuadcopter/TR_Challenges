@@ -99,7 +99,7 @@ Tasks are stored in **`banks/tasks.csv`** (opens in Excel), or use **Bingos → 
 ## Special thanks
 
 - **[Lockout](https://lockout.live)**: TR Challenges is inspired by their bingo game. Lockout didn't offer the modes I needed for Tomb Raider streams, so I built my own version tailored to the TR games. Thanks for the idea and the format!
-- **[TR Rando](https://github.com/LostArtefacts/TR-Rando)** by LostArtefacts: many challenges in this app are built around their Tomb Raider randomizer.
+- **[TR Rando](https://github.com/LostArtefacts/TR-Rando)** by LostArtefacts: some challenges in this app are built around their Tomb Raider randomizer.
 
 ---
 
