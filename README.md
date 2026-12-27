@@ -41,30 +41,16 @@ The full rules are in the app: **main menu → Rulebook**.
 
 ## Screenshots
 
-<table>
-  <tr>
-    <td align="center"><img src="docs/images/title.png" width="400"><br><sub>Main Title: Welcome to the game!</sub></td>
-    <td align="center"><img src="docs/images/options.png" width="400"><br><sub>Game setup: size, difficulties and tags</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/images/bingo.png" width="400"><br><sub>Bingo: Sample grid</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/images/ascend.png" width="400"><br><sub>Ascend with the notes panel</sub></td>
-    <td align="center"><img src="docs/images/ascend2.png" width="400"><br><sub>Ascend a few floors up</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/images/summit.png" width="400"><br><sub>Summit: the pyramid</sub></td>
-    <td align="center"><img src="docs/images/summit2.png" width="400"><br><sub>Summit, a few floors up</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/images/rush.png" width="400"><br><sub>Rush: pick one of three tasks</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/images/task.png" width="400"><br><sub>Task editor</sub></td>
-    <td align="center"><img src="docs/images/stats.png" width="400"><br><sub>Stats and win-rate graph</sub></td>
-  </tr>
-</table>
+<p align="center"><img src="docs/images/title.png" width="100%"><br><sub>Main title: welcome to the game!</sub></p>
+<p align="center"><img src="docs/images/options.png" width="100%"><br><sub>Game setup: size, difficulties and tags</sub></p>
+<p align="center"><img src="docs/images/bingo.png" width="100%"><br><sub>Bingo: sample grid with the notes panel</sub></p>
+<p align="center"><img src="docs/images/ascend.png" width="100%"><br><sub>Ascend: the start</sub></p>
+<p align="center"><img src="docs/images/ascend2.png" width="100%"><br><sub>Ascend, a few floors up</sub></p>
+<p align="center"><img src="docs/images/summit.png" width="100%"><br><sub>Summit: the pyramid</sub></p>
+<p align="center"><img src="docs/images/summit2.png" width="100%"><br><sub>Summit, a few floors up</sub></p>
+<p align="center"><img src="docs/images/rush.png" width="100%"><br><sub>Rush: pick one of three tasks</sub></p>
+<p align="center"><img src="docs/images/task.png" width="100%"><br><sub>Task editor</sub></p>
+<p align="center"><img src="docs/images/stats.png" width="100%"><br><sub>Stats and win-rate graph</sub></p>
 
 ---
 
