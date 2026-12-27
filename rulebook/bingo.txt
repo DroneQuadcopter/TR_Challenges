@@ -1,0 +1,28 @@
+## Help: "# Title" = heading, "- text" = bullet point, other lines = normal text, "##" = comment (hidden).
+# General rules
+- Play any Tomb Raider game, Remastered or Classic.
+- Glitches are not allowed.
+- You may load a save to get to a task's level (e.g. load level 12 of the game). However, you must play the whole target level from its start.
+
+# Bingo
+- To get a BINGO, complete one full row, column or main diagonal.
+- You can get several bingos at the same time.
+- Connect two lines with your final tile (row + column, row + diagonal, or column + diagonal) to hit a DUAL BINGO.
+- Connect all three at the same time to hit a TRIPLE BINGO.
+- The bravest can reach a QUAD BINGO: both diagonals plus a row and a column at the same time, all crossing the middle tile (odd grid sizes only).
+
+# Ascend
+- Climb to the top. You start on the bottom row.
+- After you complete a task, all tiles next to it become visible and unlocked.
+- Reach the flag row to win.
+
+# Summit
+- Like Ascend, but shaped like a pyramid. You must climb to the top, but each floor up has fewer tiles, so you have fewer options the higher you get.
+- Completing a tile unlocks the two tiles above it. Reach the flag at the top to win.
+
+# Rush
+- A race against the clock.
+- You get 3 tasks. Pick one and complete it.
+- The other two go back to the bank, and you move one step forward.
+- You get 3 new tasks. Pick one, complete it, and repeat until you reach your goal or the time runs out.
+- Once you have gone through the whole task bank, the tasks that rolled away can appear again. Tasks you have completed never come back.

@@ -1,0 +1,362 @@
+﻿Difficulty;Task;Values;Tags;Tooltip
+easy;TR1 Pyramid Pickups;;tr1;Find ALL pickups
+easy;TR1 Caves Pickups;;tr1;Find ALL pickups
+normal;TR1 Pyramid RACE {X}min;10,11,12;race, tr1;Finish the level under given time in minutes.
+normal;TR1 Atlantis RACE {X}min;15,17,19;race, tr1;Finish the level under given time in minutes.
+normal;TR4 Cambodia RACE {X}min;24,26,28;race, tr4;Finish the Cambodia under given time in minutes. (From the first move to last cutscene)
+normal;TR4 Tomb of Semerkhet RACE {X}min;35,37,43,45;race, tr4;Finish the level under given time in minutes.
+normal;TR4 Desert Railroad RACE {X}min;11,12,13;race, tr4;Finish the level under given time in minutes.
+normal;TR4 Guardian of Semerkhet RACE {X}min;25,26,27;race, tr4;Finish the level under given time in minutes.
+normal;TR4 KV5 RACE {X}min;11,12,13;race, tr4;Finish the level under given time in minutes.
+normal;TR4 NLNM;;nlnms, tr4;Finish the game NLNM
+hard;TR4 NLNMAS;;nlnms, tr4;Finish the game NLNMAS
+extreme;TR4 NLNMPO;;nlnms, tr4;Finish the game NLNMPO (except where you have to use other guns)
+extreme;TR4 NLNMASPO;;nlnms, tr4;Finish the game NLNMPO (except where you have to use other guns)
+normal;TR4 Alexandria RACE {X}min;1,2,3,5,7,9;race, tr4;Finish the level under given time in minutes.
+normal;TR4 Coastal Ruins (1) RACE {X}min;5,7,9;race, tr4;Finish the level first visit under given time in minutes.
+normal;TR4 Pharos + Cleopatra RACE {X}min;15,17,19;race, tr4;Finish the section under given time in minutes. (Start of Pharos - Reach City of the Dead)
+extreme;TR4 Demetrius RACE {X}min;1,2,3;race, tr4;Finish the level under given time in minutes.
+hard;TR4 Karnak-Semerkhet {X}min;60,65,70;tr4;Finish the level segment under given time in minutes. From Start of Temple of Karnak to Start of Semerkhet.
+hard;TR4 City-Citadel RACE {X}min;20,22,24;race, tr4;Finish the level segment under given time in minutes. From Start of City of the Dead to Citadel (NOT GATE).
+hard;TR4 Citadel RACE {X}min;10,12,14;race, tr4;Finish the level under given time in minutes.
+hard;TR4 Sphinx Complex RACE {X}min;4,5,6,10;race, tr4;Finish the level under given time in minutes. (First Visit)
+hard;TR4 Underneath Sphinx RACE {X}min;12,14,16;race, tr4;Finish the level under given time in minutes.
+hard;TR4 Kill SETH (not Seal, KILL!!!);;tr4;NG+ needed
+extreme;TR4 SETH-terminator;;tr4;Kill SETH, while not using medipacks in the level, not saving during the battle, having above 75% HP after the battle.
+hard;TR4 Menkaure RACE {X}min;4,5,6,7;race, tr4;Finish the level under given time in minutes. (Not Inside)
+hard;TR4 Mastabas RACE {X}min;9,10,11,12;race, tr4;Finish the level under given time in minutes. (Not Inside)
+hard;TR4 Inside Menkaure RACE {X}min;8,9,10,11;race, tr4;Finish the level under given time in minutes. (First Visit)
+extreme;TR4 The Great Pyramid RACE {X}min;2,3,4,5;race, tr4;Finish the level under given time in minutes. (First Visit)
+hard;TR4 Khufu Pyramids RACE {X}min;5,6,7;race, tr4;Finish the level under given time in minutes. (First Visit)
+hard;TR4 Inside the Great Pyramid RACE {X}min;7,8,9,10;race, tr4;Finish the level under given time in minutes. (First Visit)
+hard;TR4 Temple of Horus RACE {X}min;8,9,10,11;race, tr4;Finish the level under given time in minutes.
+normal;TR4 Valley of the Kings RACE {X}min;8,9,10;race, tr4;Finish the level under given time in minutes.
+normal;TR4 Burial Chambers RACE {X}min;24,25,26;race, tr4;Finish the level under given time in minutes. (Includes mandatory watch of Seths inprisonment)
+normal;TR4 Tomb of the Seth RACE {X}min;21,22,23;race, tr4;Finish the level under given time in minutes.
+normal;TR3 Jungle RACE {X}min;3,5,10;race, tr3;Finish the level under given time in minutes.
+normal;TR3 Temple Ruins RACE {X}min;21,22,23;race, tr3;Finish the level under given time in minutes.
+normal;TR3 River Ganges RACE {X}min;12,14,15;race, tr3;Finish the level under given time in minutes.
+normal;TR3 Caves of Kaliya RACE {X}min;3,5,7;race, tr3;Finish the level under given time in minutes.
+normal;TR3 Nevada Desert RACE {X}min;17,19,21;race, tr3;Finish the level under given time in minutes.
+normal;TR3 HSC RACE {X}min;20,21,23;race, tr3;Finish the level under given time in minutes.
+normal;TR3 Area 51 RACE {X}min;23,25,27;race, tr3;Finish the level under given time in minutes.
+normal;TR3 Coastal Village RACE {X}min;15,17,19;race, tr3;Finish the level under given time in minutes.
+normal;TR3 Crash Site RACE {X}min;15,16,18;race, tr3;Finish the level under given time in minutes.
+normal;TR3 Thames Wharf RACE {X}min;2,8,10,11;race, tr3;Finish the level under given time in minutes.
+normal;TR3 Luds Gate RACE {X}min;25,27,29;race, tr3;Finish the level under given time in minutes.
+normal;TR3 Madubu RACE {X}min;21,23,25;race, tr3;Finish the level under given time in minutes.
+normal;TR3 Temple of Puna RACE {X}min;5,7,9;race, tr3;Finish the level under given time in minutes.
+normal;TR3 Lost City of Tinos RACE {X}min;30,32,34;race, tr3;Finish the level under given time in minutes.
+normal;TR3 Aldwych RACE {X}min;23,25,27;race, tr3;Finish the level under given time in minutes.
+normal;TR3 Antarctica RACE {X}min;17,18,19;race, tr3;Finish the level under given time in minutes.
+normal;TR3 City RACE {X}min;5,6,7;race, tr3;Finish the level under given time in minutes.
+normal;TR3 RX Tech Mines RACE {X}min;23,25,27;race, tr3;Finish the level under given time in minutes.
+normal;TR3 Meteorite Cavern RACE {X}min;6,7,8,9,10;race, tr3;Finish the level under given time in minutes.
+normal;TR1 Mirrorverse {X};2,3,4,5,6,7;tr1;Finish X levels with left-right controlls swapped. X is number in mirrorverse.
+normal;TR2 Mirrorverse {X};2,3,4,5,6,7;tr2;Finish X levels with left-right controlls swapped. X is number in mirrorverse.
+normal;TR3 Mirrorverse {X};2,3,4,5,6,7;tr3;Finish X levels with left-right controlls swapped. X is number in mirrorverse.
+extreme;TR2 Multi-Mirrorverse {X};2,3,4;tr2;Finish X levels with left-right and forward- backward controlls swapped. X is number in mirrorverse.
+extreme;TR3 Multi-Mirrorverse {X};2,3,4;tr3;Finish X levels with left-right and forward- backward controlls swapped. X is number in mirrorverse.
+extreme;TR1 Multi-Mirrorverse {X};2,3,4;tr1;Finish X levels with left-right and forward- backward controlls swapped. X is number in mirrorverse.
+normal;TR1 Mines RACE {X}min;8,9,10;race, tr1;Finish the level under given time in minutes.
+normal;TR1 Sanctuary RACE {X}min;12,14,15;race, tr1;Finish the level under given time in minutes.
+normal;TR1 Obelisk RACE {X}min;7,8,9;race, tr1;Finish the level under given time in minutes.
+normal;TR1 City of Khamoon RACE {X}min;6,7,8;race, tr1;Finish the level under given time in minutes.
+normal;TR1 Vilcabamba RACE {X}min;5,7,8;race, tr1;Finish the level under given time in minutes.
+normal;TR1 Lost Valley RACE {X}min;5,6,7;race, tr1;Finish the level under given time in minutes.
+normal;TR1 Qualopec RACE {X}min;5,6,7;race, tr1;Finish the level under given time in minutes.
+normal;TR1 Tihocan RACE {X}min;8,9,10;race, tr1;Finish the level under given time in minutes.
+normal;TR5 Streets RACE {X}min;13,14,15;race, tr5;Finish the level under given time in minutes.
+normal;TR5 Market RACE {X}min;15,16,17;race, tr5;Finish the level under given time in minutes.
+normal;TR5 Colosseum RACE {X}min;9,10,11;race, tr5;Finish the level under given time in minutes.
+normal;TR5 Base RACE {X}min;10,11,12;race, tr5;Finish the level under given time in minutes.
+normal;TR5 Deepsea Dive RACE {X}min;3,4,5;race, tr5;Finish the level under given time in minutes.
+normal;TR5 Gallows RACE {X}min;10,11,12;race, tr5;Finish the level under given time in minutes.
+normal;TR5 Submarine RACE {X}min;15,16,17;race, tr5;Finish the level under given time in minutes.
+normal;TR5 Escape with Iris RACE {X}min;15,17,19;race, tr5;Finish the level under given time in minutes.
+normal;TR5 Sinking Submarine RACE {X}min;14,15,16;race, tr5;Finish the level under given time in minutes.
+normal;TR5 Labyrinth RACE {X}min;8,9,10;race, tr5;Finish the level under given time in minutes.
+normal;TR5 Old Mill RACE {X}min;20,21,22;race, tr5;Finish the level under given time in minutes.
+normal;TR5 13th Floor RACE {X}min;15,16,17;race, tr5;Finish the level under given time in minutes.
+normal;TR5 Red Alert RACE {X}min;25,26,27;race, tr5;Finish the level under given time in minutes.
+normal;TR1 Cistern RACE {X}min;8,9,10;race, tr1;Finish the level under given time in minutes.
+normal;TR1 Colosseum RACE {X}min;6,7,8;race, tr1;Finish the level under given time in minutes.
+normal;TR1 Caves RACE {X}min;4,5,6;race, tr1;Finish the level under given time in minutes.
+normal;TR1 Midas RACE {X}min;10,12,14;race, tr1;Finish the level under given time in minutes.
+normal;TR1 Folly RACE {X}min;9,10,11;race, tr1;Finish the level under given time in minutes.
+easy;TR3 Antarctica Pickups;;tr3;Find ALL pickups
+easy;TR3 Aldwych Pickups;;tr3;Find ALL pickups
+easy;TR3 Area 51 Pickups;;tr3;Find ALL pickups
+easy;TR3 Caves of Kaliya Pickups;;tr3;Find ALL pickups
+easy;TR3 City Pickups;;tr3;Find ALL pickups
+easy;TR3 Coastal Village Pickups;;tr3;Find ALL pickups
+easy;TR3 Crash Site Pickups;;tr3;Find ALL pickups
+easy;TR3 HSC Pickups;;tr3;Find ALL pickups
+easy;TR3 Temple of Puna Pickups;;tr3;Find ALL pickups
+easy;TR3 Temple Ruins Pickups;;tr3;Find ALL pickups
+easy;TR3 Thames Wharf Pickups;;tr3;Find ALL pickups
+easy;TR3 Nevada Desert Pickups;;tr3;Find ALL pickups
+easy;TR3 River Ganges Pickups;;tr3;Find ALL pickups
+easy;TR3 RX Tech Mines Pickups;;tr3;Find ALL pickups
+easy;TR3 Jungle Pickups;;tr3;Find ALL pickups
+easy;TR3 Lost City of Tinos Pickups;;tr3;Find ALL pickups
+easy;TR3 Luds Gate Pickups;;tr3;Find ALL pickups
+easy;TR3 Madubu Pickups;;tr3;Find ALL pickups
+easy;TR3 Meteorite Cavern Pickups;;tr3;Find ALL pickups
+easy;TR1 Atlantis Pickups;;tr1;Find ALL pickups
+hard;TR1 Glitchless under {X} minutes;180,200,220;tr1;Finish the game.
+easy;TR1 Atlantis Kills;;tr1;Leave noone alive
+easy;TR3 Coastal Village Kills;;tr3;Leave noone alive
+easy;TR3 Temple Ruins Kills;;tr3;Leave noone alive
+easy;TR3 Crash Site Kills;;tr3;Leave noone alive
+easy;TR3 Madubu Kills;;tr3;Leave noone alive
+easy;TR3 Temple of Puna Kills;;tr3;Leave noone alive
+easy;TR3 Jungle Kills;;tr3;Leave noone alive
+easy;TR3 HSC Kills;;tr3;Leave noone alive
+easy;TR3 Nevada Desert Kills;;tr3;Leave noone alive
+easy;TR3 Thames Wharf Kills;;tr3;Leave noone alive
+easy;TR3 Antarctica Kills;;tr3;Leave noone alive
+easy;TR3 RX Tech Mines Kills;;tr3;Leave noone alive
+easy;TR3 Lost City of Tinos Kills;;tr3;Leave noone alive
+easy;TR3 Meteorite Cavern Kills;;tr3;Leave noone alive
+easy;TR3 City Kills;;tr3;Leave noone alive
+easy;TR3 Area 51 Kills;;tr3;Leave noone alive
+easy;TR3 Luds Gate Kills;;tr3;Leave noone alive
+easy;TR3 Caves of Kaliya Kills;;tr3;Leave noone alive
+easy;TR3 River Ganges Kills;;tr3;Leave noone alive
+easy;TR3 Aldwych Kills;;tr3;Leave noone alive
+normal;TR1 Greece NLNMAS;;tr1;NLNMAS Greece chapter
+easy;TR1 Greece NLNM;;tr1;NLNM Greece chapter
+hard;TR1 Greece NLNMASPO;;tr1;NLNMASPO Greece chapter
+normal;TR1 Greece NLNMPO;;tr1;NLNMPO Greece chapter
+easy;TR1 Egypt NLNM;;tr1;NLNM Egypt chapter
+easy;TR1 Lost Island NLNM;;tr1;NLNM Lost Island chapter
+normal;TR1 Lost Island NLNMAS;;tr1;NLNMAS Lost Island chapter
+normal;TR1 Lost Island NLNMPO;;tr1;NLNMPO Lost Island chapter
+hard;TR1 Lost Island NLNMASPO;;tr1;NLNMASPO Lost Island chapter
+hard;TR1 NLNM;;nlnms, tr1;NLNM whole game
+hard;TR3 NLNM;;nlnms, tr3;NLNM whole game
+hard;TR2 NLNM;;nlnms, tr2;NLNM whole game
+normal;TR5 NLNM;;nlnms, tr5;NLNM whole game
+extreme;TR2 NLNMAS;;nlnms, tr2;NLNMAS whole game
+extreme;TR5 NLNMAS;;nlnms, tr5;NLNMAS whole game
+extreme;TR3 NLNMAS;;nlnms, tr3;NLNMAS whole game
+extreme;TR1 NLNMAS;;nlnms, tr1;NLNMAS whole game
+extreme;TR1 NLNMASPO;;nlnms, tr1;NLNMASPO whole game
+extreme;TR3 NLNMASPO;;nlnms, tr3;NLNMASPO whole game
+extreme;TR2 NLNMASPO;;nlnms, tr2;NLNMASPO whole game
+extreme;TR5 NLNMASPO;;nlnms, tr5;NLNMASPO whole game
+extreme;TR2 NLNMPO;;nlnms, tr2;NLNMPO whole game
+extreme;TR3 NLNMPO;;nlnms, tr3;NLNMPO whole game
+extreme;TR5 NLNMPO;;nlnms, tr5;NLNMPO whole game (PO unless you have to use other guns)
+extreme;TR2 This is not the way;;tr2;Lara must be ran over by last snowmobiler, revaluating her choice replaying the level letting the first snowmobiler live
+extreme;TR1 NLNMPO;;nlnms, tr1;NLNMPO whole game
+normal;TR1 Egypt NLNMAS;;tr1;NLNMAS Egypt chapter
+normal;TR1 Egypt NLNMPO;;tr1;NLNMPO Egypt chapter
+hard;TR1 Egypt NLNMASPO;;tr1;NLNMASPO Egypt chapter
+easy;TR1 Peru NLNM;;tr1;NLNM Peru chapter
+normal;TR1 Peru NLNMPO;;tr1;NLNMPO Peru chapter
+hard;TR1 Peru NLNMASPO;;tr1;NLNMASPO Peru chapter
+normal;TR1 Peru NLNMAS;;tr1;NLNMAS Peru chapter
+normal;TR2 Rig + Wreck NLNM;;tr2;NLNM (Rig - Deck) levels
+normal;TR2 Tibet NLNM;;tr2;NLNM (Foothills - Palace) levels
+hard;TR2 Tibet NLNMAS;;tr2;NLNMAS (Foothills - Palace) levels
+hard;TR2 Good boy;;tr2;Do not kill any dogs in Venice levels.
+hard;TR2 Napalm;;tr2;Do not kill any flamethrowers in the game.
+hard;TR2 I am sorry;;tr2;Get lit by flamethrower in Diving Area for 5 seconds. Extinguisihng self. Forgive the enemy by letting him live
+hard;TR2 Armed and Dangerous;;tr2;Attempt to bring an armed snowmobile into Barkhang Monastery and survive
+hard;TR2 Mission Impossible;;tr2;Get through the trap gauntlet in Barkhang Monastery without taking damage, collecting the jade secret on the way
+hard;TR2 Oxygen;;tr2;Do not kill any SCUBA divers in the game.
+hard;TR2 Tibet NLNMASPO;;tr2;NLNMASPO (Foothills - Palace) levels
+hard;TR2 Tibet NLNMPO;;tr2;NLNMPO (Foothills - Palace) levels
+hard;TR2 Rig + Wreck NLNMAS;;tr2;NLNMAS (Rig - Deck) levels
+hard;TR2 Rig + Wreck NLNMASPO;;tr2;NLNMASPO (Rig - Deck) levels
+hard;TR2 Rig + Wreck NLNMPO;;tr2;NLNMPO (Rig - Deck) levels
+easy;TR1 Vilcabamba Kills;;tr1;Leave noone alive
+easy;TR1 Lost Valley Kills;;tr1;Leave noone alive
+easy;TR1 Qualopec Kills;;tr1;Leave noone alive
+easy;TR1 Folly Kills;;tr1;Leave noone alive
+easy;TR1 Colosseum Kills;;tr1;Leave noone alive
+easy;TR1 Midas Kills;;tr1;Leave noone alive
+easy;TR1 Cistern Kills;;tr1;Leave noone alive
+easy;TR1 Tihocan Kills;;tr1;Leave noone alive
+easy;TR1 City of Khamoon Kills;;tr1;Leave noone alive
+easy;TR1 Obelisk Kills;;tr1;Leave noone alive
+easy;TR1 Sanctuary Kills;;tr1;Leave noone alive
+easy;TR1 Mines Kills;;tr1;Leave noone alive
+easy;TR1 Pyramid Kills;;tr1;Leave noone alive
+easy;TR1 Caves Kills;;tr1;Leave noone alive
+easy;TR1 Mines Pickups;;tr1;Find ALL pickups
+easy;TR1 Sanctuary Pickups;;tr1;Find ALL pickups
+easy;TR1 Obelisk Pickups;;tr1;Find ALL pickups
+easy;TR1 Vilcabamba Pickups;;tr1;Find ALL pickups
+easy;TR1 Tihocan Pickups;;tr1;Find ALL pickups
+easy;TR1 City of Khamoon Pickups;;tr1;Find ALL pickups
+easy;TR1 Midas Pickups;;tr1;Find ALL pickups
+easy;TR1 Colosseum Pickups;;tr1;Find ALL pickups
+easy;TR1 Folly Pickups;;tr1;Find ALL pickups
+easy;TR1 Qualopec Pickups;;tr1;Find ALL pickups
+easy;TR1 Lost Valley Pickups;;tr1;Find ALL pickups
+easy;TR1 Rando - Easy - {X} Levels;2,3,4,5;randomizer, tr1;Randomize Level order, Secrets, Item position
+normal;TR1 Rando - Easy - {X} Levels NG+;2,3,4,5;randomizer, tr1;Randomize Level order, Secrets, Item position
+normal;TR2 Rando - Enemies 2 {X} levels;2,3,4,5;randomizer, tr2;Every enemy will be either Gunman 1+2, Masked Goon 1+2 or Mercenary 1 - 3
+hard;TR2 Rando - Enemies 2 {X} levels NG+;2,3,4,5;randomizer, tr2;Every enemy will be either Gunman 1+2, Masked Goon 1+2 or Mercenary 1 - 3
+hard;TR2 Rando - Enemies 3 {X} levels;3,4,5,6;randomizer, tr2;Every enemy will be either Knifethrower, Skidoo, Yeti, T-Rex, Mercenary 1 - 3
+extreme;TR2 Rando - Enemies 3 {X} levels NG+;3,4,5,6;randomizer, tr2;Every enemy will be either Knifethrower, Skidoo, Yeti, T-Rex, Mercenary 1 - 3
+extreme;TR2 Rando - Enemies 4 {X} levels;4,5,6,7;randomizer, tr2;Every enemy will be either Skidoo or Flamethrower
+extreme;TR2 Rando - Enemies 4 {X} levels NG+;4,5,6,7;randomizer, tr2;Every enemy will be either Skidoo or Flamethrower
+extreme;TR2 Rando - Enemies 5 {X} levels;4,5,6,7;randomizer, tr2;Every enemy will be Flamethrower
+extreme;TR2 Rando - Enemies 5 {X} levels NG+;4,5,6,7;randomizer, tr2;Every enemy will be Flamethrower
+extreme;TR2 Rando - Enemies 6 {X} levels NG+;4,5,6,7;randomizer, tr2;Every enemy will be Skidoo
+extreme;TR2 Rando - Enemies 6 {X} levels;4,5,6,7;randomizer, tr2;Every enemy will be Skidoo
+hard;TR2 Rando - Enemies 7 {X} levels;4,5,6,7;randomizer, tr2;Every enemy will be T-Rex
+extreme;TR2 Rando - Enemies 7 {X} levels NG+;4,5,6,7;randomizer, tr2;Every enemy will be T-Rex
+extreme;TR2 Rando - Enemies 8 {X} levels;2,3,4,5;randomizer, tr2;Every enemy will be Bird Boss (Unconditional behaviour)
+extreme;TR2 Rando - Enemies 8 {X} levels NG+;2,3,4,5;randomizer, tr2;Every enemy will be Bird Boss (Unconditional behaviour)
+hard;TR2 Rando - Enemies 9 {X} levels;3,4,5;randomizer, tr2;Every enemy will be Shotgun Goon (BOSS)
+extreme;TR2 Rando - Enemies 9 {X} levels NG+;3,4,5;randomizer, tr2;Every enemy will be Shotgun Goon (BOSS)
+easy;TR2 Rando - Enemies 1 - {X} levels;2,3,4;randomizer, tr2;Every enemy will be either Stick Goon, Mercenary 1 + 2 or Tiger
+normal;TR2 Rando - Enemies 1 - {X} levels NG+;2,3,4;randomizer, tr2;Every enemy will be either Stick Goon, Mercenary 1 + 2 or Tiger
+extreme;TR1 Rando - Enemies 1 - {X} levels;2,3,4,5;randomizer, tr1;Every enemy will be either Atlantean or Mummy (Ground / Winged)
+extreme;TR1 Rando - Enemies 1 - {X} levels NG+;2,3,4,5;randomizer, tr1;Every enemy will be either Atlantean or Mummy (Ground / Winged)
+normal;TR1 Rando - Enemies 2 - {X} levels;2,3,4;randomizer, tr1;Every enemy will be either Centaur, Crocodile, Lion/ess, Panther, Raptor
+hard;TR1 Rando - Enemies 2 - {X} levels NG+;2,3,4;randomizer, tr1;Every enemy will be either Centaur, Crocodile, Lion/ess, Panther, Raptor
+easy;TR1 Rando - Enemies 3 - {X} levels;2,3,4;randomizer, tr1;Every enemy will be either Wolf, Raptor, Centaur
+normal;TR1 Rando - Enemies 3 - {X} levels NG+;2,3,4;randomizer, tr1;Every enemy will be either Wolf, Raptor, Centaur
+normal;TR1 Rando - Enemies 4 - {X} levels;2,3,4;randomizer, tr1;Every enemy will be either Bear, Gorilla, Mummy (both)
+hard;TR1 Rando - Enemies 4 - {X} levels NG+;2,3,4;randomizer, tr1;Every enemy will be either Bear, Gorilla, Mummy (both)
+hard;TR1 Rando - Enemies 5 - {X} levels;2,3,4;randomizer, tr1;Every enemy will be either Cowboy, Larson, Pierre, Kold
+extreme;TR1 Rando - Enemies 5 - {X} levels NG+;2,3,4;randomizer, tr1;Every enemy will be either Cowboy, Larson, Pierre, Kold
+extreme;TR1 Rando - Enemies 6 - {X} levels;2,3;randomizer, tr1;Every enemy will be either Atlantean or Mummy (Ground/Winged) , Natla, Torso
+extreme;TR1 Rando - Enemies 6 - {X} levels NG+;2,3;randomizer, tr1;Every enemy will be either Atlantean or Mummy (Ground/Winged) , Natla, Torso
+easy;TR1 Rando - Enemies 7 - {X} levels;2,3,4;randomizer, tr1;Every enemy will be any mammal
+normal;TR1 Rando - Enemies 7 - {X} levels NG+;2,3,4;randomizer, tr1;Every enemy will be any mammal
+easy;TR3 Rando - Enemies 1 - {X} levels;2,3,4;randomizer, tr3;Every enemy will be either MP (ranged), Raptor or Dog
+normal;TR3 Rando - Enemies 1 - {X} levels NG+;2,3,4;randomizer, tr3;Every enemy will be either MP (ranged), Raptor or Dog
+normal;TR3 Rando - Enemies 2 - {X} levels;3,4,5;randomizer, tr3;Every enemy will be either Gunman, RX mutant (both)
+hard;TR3 Rando - Enemies 2 - {X} levels NG+;3,4,5;randomizer, tr3;Every enemy will be either Gunman, RX mutant (both)
+easy;TR3 Rando - Enemies 7 - {X} levels;1,2,3;randomizer, tr3;Every enemy will be either Reptile or Bird
+normal;TR3 Rando - Enemies 7 - {X} levels NG+;1,2,3;randomizer, tr3;Every enemy will be either Reptile or Bird
+normal;TR3 Rando - Enemies 8 - {X} levels;1,2,3,4;randomizer, tr3;Every enemy will be any form of hostile bipeds
+hard;TR3 Rando - Enemies 8 - {X} levels NG+;1,2,3,4;randomizer, tr3;Every enemy will be any form of hostile bipeds
+normal;TR3 Rando - Enemies 9 - {X} levels;1,2,3,4;randomizer, tr3;Every enemy will be any form of dinosaur
+hard;TR3 Rando - Enemies 9 - {X} levels NG+;1,2,3,4;randomizer, tr3;Every enemy will be any form of dinosaur
+hard;TR3 Rando - Enemies 4 - {X} levels NG+;4,5,6;randomizer, tr3;Every enemy will be either RX Mutant (both), Tinnos monster, T-Rex or MP (MP5)
+normal;TR3 Rando - Enemies 4 - {X} levels;4,5,6;randomizer, tr3;Every enemy will be either RX Mutant (both), Tinnos monster, T-Rex or MP (MP5)
+normal;TR3 Rando - Enemies 5 - {X} levels;3,4,5;randomizer, tr3;Every enemy will be either Tribesman (both), Raptor, T-Rex or Shiva
+hard;TR3 Rando - Enemies 5 - {X} levels NG+;3,4,5;randomizer, tr3;Every enemy will be either Tribesman (both), Raptor, T-Rex or Shiva
+extreme;TR3 Rando - Enemies 6 - {X} levels;3,4,5,6;randomizer, tr3;Every enemy will be either Tinos Monster, Rx Mutant or Flamethrower
+extreme;TR3 Rando - Enemies 6 - {X} levels NG+;3,4,5,6;randomizer, tr3;Every enemy will be either Tinos Monster, Rx Mutant or Flamethrower
+normal;TR3 Rando - Enemies 3 - {X} levels;3,4,5;randomizer, tr3;Every enemy will be either Shiva, T-Rex, London Guard, Dog, Gunman
+hard;TR3 Rando - Enemies 3 - {X} levels NG+;3,4,5;randomizer, tr3;Every enemy will be either Shiva, T-Rex, London Guard, Dog, Gunman
+easy;TR3 Rando - Easy - {X} Levels;2,3,4,5;randomizer, tr3;Randomize Level order, Secrets, Item position
+normal;TR3 Rando - Easy - {X} Levels NG+;2,3,4,5;randomizer, tr3;Randomize Level order, Secrets, Item position
+easy;TR2 Rando - Easy - {X} Levels;2,3,4,5;randomizer, tr2;Randomize Level order, Secrets, Item position
+normal;TR2 Rando - Easy - {X} Levels NG+;2,3,4,5;randomizer, tr2;Randomize Level order, Secrets, Item position
+easy;TR2 Rig kills;;tr2;Leave noone alive
+easy;TR2 Rig pickups;;tr2;Find ALL pickups
+easy;TR2 Venice kills;;tr2;Leave noone alive
+easy;TR2 Venice pickups;;tr2;Find ALL pickups
+easy;TR2 Bartoli kills;;tr2;Leave noone alive
+easy;TR2 Bartoli pickups;;tr2;Find ALL pickups
+easy;TR2 Opera kills;;tr2;Leave noone alive
+easy;TR2 Opera pickups;;tr2;Find ALL pickups
+easy;TR2 Palace kills;;tr2;Leave noone alive
+easy;TR2 Palace pickups;;tr2;Find ALL pickups
+easy;TR2 Diving Area kills;;tr2;Leave noone alive
+easy;TR2 Diving Area pickups;;tr2;Find ALL pickups
+easy;TR2 40 Fathoms kills;;tr2;Leave noone alive
+easy;TR2 40 Fathoms pickups;;tr2;Find ALL pickups
+easy;TR2 Deck kills;;tr2;Leave noone alive
+easy;TR2 Deck pickups;;tr2;Find ALL pickups
+easy;TR2 Quarters pickups;;tr2;Find ALL pickups
+easy;TR2 Quarters kills;;tr2;Leave noone alive
+easy;TR2 Doria kills;;tr2;Leave noone alive
+easy;TR2 Doria pickups;;tr2;Find ALL pickups
+easy;TR2 Barkhang kills;;tr2;Leave noone alive (excluding monks)
+easy;TR2 Barkhang pickups;;tr2;Find ALL pickups
+easy;TR2 Talion kills;;tr2;Leave noone alive
+easy;TR2 Talion pickups;;tr2;Find ALL pickups
+easy;TR2 Foothills kills;;tr2;Leave noone alive
+easy;TR2 Foothills pickups;;tr2;Find ALL pickups
+easy;TR5 Escape with Iris pickups;;tr5;Find ALL pickups
+easy;TR5 Escape with Iris kills;;tr5;Leave noone alive
+easy;TR5 Market pickups;;tr5;Find ALL pickups
+easy;TR5 Market kills;;tr5;Leave noone alive
+easy;TR5 Colosseum pickups;;tr5;Find ALL pickups
+easy;TR5 Colosseum kills;;tr5;Leave noone alive
+easy;TR5 Base pickups;;tr5;Find ALL pickups
+easy;TR5 Base kills;;tr5;Leave noone alive
+easy;TR5 Submarine pickups;;tr5;Find ALL pickups
+easy;TR5 Submarine kills;;tr5;Leave noone alive
+easy;TR5 13th floor pickups;;tr5;Find ALL pickups
+easy;TR5 13th floor kills;;tr5;Leave noone alive
+hard;TR5 Ranger;;tr5;Get through both Shooting ranges without saving in Red Alert
+easy;TR5 Deepsea dive pickups;;tr5;Find ALL pickups
+easy;TR5 Sinking Submarine pickups;;tr5;Find ALL pickups
+easy;TR5 Sinking Submarine kills;;tr5;Leave noone alive
+easy;TR5 Labyrinth pickups;;tr5;Find ALL pickups
+easy;TR5 Gallows pickups;;tr5;Find ALL pickups
+easy;TR5 Old Mill pickups;;tr5;Find ALL pickups
+easy;TR5 Red Alert pickups;;tr5;Find ALL pickups
+easy;TR5 Red Alert kills;;tr5;Leave noone alive
+easy;TR5 Streets pickups;;tr5;Find ALL pickups
+easy;TR5 Streets kills;;tr5;Leave noone alive
+easy;TR2 Home kills;;tr2;Leave noone alive
+easy;TR2 Home pickups;;tr2;Find ALL pickups
+easy;TR2 Floaters kills;;tr2;Leave noone alive
+easy;TR2 Floaters pickups;;tr2;Find ALL pickups
+easy;TR2 Lair kills;;tr2;Leave noone alive
+easy;TR2 Lair pickups;;tr2;Find ALL pickups
+easy;TR2 Wall pickups;;tr2;Find ALL pickups
+easy;TR2 Wall kills;;tr2;Leave noone alive
+easy;TR2 Historian;;tr2;completing Venice without destroying any gondolas
+easy;TR2 Bombs away;;tr2;completing Bartoli Hideout without blowing up the bomb
+easy;TR2 Xian kills;;tr2;Leave noone alive
+normal;TR1 Rando - Normal - {X} Levels;2,3,4,5;randomizer, tr1;Randomize Level order, Secrets, Item position, Start position, Enemies
+hard;TR1 Rando - Normal - {X} Levels NG+;2,3,4,5;randomizer, tr1;Randomize Level order, Secrets, Item position, Start position, Enemies
+normal;TR3 Rando - Normal - {X} Levels;2,3,4,5;randomizer, tr3;Randomize Level order, Secrets, Item position, Start position, Enemies
+hard;TR3 Rando - Normal - {X} Levels NG+;2,3,4,5;randomizer, tr3;Randomize Level order, Secrets, Item position, Start position, Enemies
+normal;TR2 Rando - Normal - {X} Levels;2,3,4,5;randomizer, tr2;Randomize Level order, Secrets, Item position, Start position, Enemies
+hard;TR2 Rando - Normal - {X} Levels NG+;2,3,4,5;randomizer, tr2;Randomize Level order, Secrets, Item position, Start position, Enemies
+normal;TR2 Bartoli RACE {X}min;10,12,14;race, tr2;Finish the level under given time.
+normal;TR2 Venice RACE {X}min;8,9,10;race, tr2;Finish the level under given time.
+normal;TR2 Diving Area RACE {X}min;15,17,18;race, tr2;Finish the level under given time.
+normal;TR2 Wall RACE {X}min;8,9,10;race, tr2;Finish the level under given time.
+normal;TR2 Opera RACE {X}min;8,9,10;race, tr2;Finish the level under given time.
+normal;TR2 Time to go BRAAAAP!!!!!;;tr2;Kill enemies by running them over with snowmobile in Tibetan Foothils. Other ways of killing are restricted.
+normal;TR2 Rig RACE {X}min;16,17,19;race, tr2;Finish the level under given time.
+normal;TR2 Floaters RACE {X}min;25,28,30;race, tr2;Finish the level under given time.
+normal;TR2 Ecologist;;tr2;Finish Tibetan Foothills on foot.
+normal;TR2 Home RACE {X}min;8,9,10;race, tr2;Finish the level under given time.
+normal;TR2 Quarters RACE {X}min;15,16,17;race, tr2;Finish the level under given time.
+normal;TR2 Barkhang RACE {X}min;43,45,47;race, tr2;Finish the level under given time.
+normal;TR2 40 Fathoms RACE {X}min;13,14,16;race, tr2;Finish the level under given time.
+normal;TR2 Foothills RACE {X}min;19,21,22;race, tr2;Finish the level under given time.
+normal;TR2 Let the world burn;;tr2;Get through the door past the burners without turning them off and survive in 40 Fathoms
+normal;TR2 Rabies;;tr2;Starting at the entrance of the subterranean lake, collect the key on the raft without entering the water in The Deck
+normal;TR2 SCUBA Lara;;tr2;Complete the 2-lever underwater section near the circular saw in one go without running out of air in Diving Area.
+normal;TR2 Deck RACE {X}min;15,17,19;race, tr2;Finish the level under given time.
+normal;TR2 Doria RACE {X}min;30,31,33;race, tr2;Finish the level under given time.
+normal;TR2 Xian RACE {X}min;10,12,14,31;race, tr2;Finish the level under given time.
+normal;TR2 Palace RACE {X}min;14,15,17;race, tr2;Finish the level under given time.
+normal;TR2 Talion RACE {X}min;14,16,18;race, tr2;Finish the level under given time.
+normal;TR2 Lair RACE {X}min;6,8,9;race, tr2;Finish the level under given time.
+normal;TR2 Stealthy actor.;;tr2;Enter the Opera house without opening the wooden trapdoors on the domed roof
+normal;TR2 Second chance;;tr2;Incapacitate the Dragon at least five times before finishing the fight, without using medipacks in Dragons Lair
+normal;TR2 I am no frogman;;tr2;From the start, recover your gear from the plane without entering the water or using glitchess in Offshore Rig
+normal;TR2 Invisible woman of Opera;;tr2;Board the plane without using medipacks in the level + kill noone in the final storage room
+hard;TR3 Rando - Hard - {X} Levels;2,3,4,5;randomizer, tr3;Randomize Level order, Secrets, Item position, Start position, Enemies, Ammoless and Unarmed 50% of time
+extreme;TR3 Rando - Hard - {X} Levels NG+;2,3,4,5;randomizer, tr3;Randomize Level order, Secrets, Item position, Start position, Enemies, Ammoless and Unarmed 50% of time
+hard;TR2 Rando - Hard - {X} Levels;2,3,4,5;randomizer, tr2;Randomize Level order, Secrets, Item position, Start position, Enemies, Always Ammoless and Unarmed, Invisible 50% times
+extreme;TR2 Rando - Hard - {X} Levels NG+;2,3,4,5;randomizer, tr2;Randomize Level order, Secrets, Item position, Start position, Enemies, Always Ammoless and Unarmed, Invisible 50% times
+hard;TR1 Rando - Hard - {X} Levels;2,3,4,5;randomizer, tr1;Randomize Level order, Secrets, Item position, Start position, Enemies, Always Ammoless and Unarmed
+extreme;TR1 Rando - Hard - {X} Levels NG+;2,3,4,5;randomizer, tr1;Randomize Level order, Secrets, Item position, Start position, Enemies, Always Ammoless and Unarmed
+extreme;TR1 Rando - Extreme - {X} Levels;2,3,4,5;randomizer, tr1;Randomize Levels, Secrets, Items, Start, Enemies, Always Ammoless and Unarmed, Health 50%
+extreme;TR1 Rando - Extreme - {X} Levels NG+;2,3,4,5;randomizer, tr1;Randomize Levels, Secrets, Items, Start, Enemies, Always Ammoless and Unarmed, Health 50%
+extreme;TR2 Mastermind;;tr2;Finish with 48 secrets under 6h 35m 35s Glitchless.
+extreme;TR2 Master;;tr2;Finish the game in less than 03 : 35 : 00. Glitchless
+extreme;TR2 Rando - Extreme - {X} Levels;2,3,4,5;randomizer, tr2;Randomize Levels, Secrets, Items, Start, Enemies, Always Ammoless and Unarmed, Always Invisible
+extreme;TR2 Rando - Extreme - {X} Levels NG+;2,3,4,5;randomizer, tr2;Randomize Levels, Secrets, Items, Start, Enemies, Always Ammoless and Unarmed, Always Invisible
+extreme;TR3 Rando - Extreme - {X} Levels;2,3,4,5;randomizer, tr3;Randomize Levels, Secrets, Items, Start, Enemies, Always Ammoless and Unarmed, No Unarmed level items
+extreme;TR3 Rando - Extreme - {X} Levels NG+;2,3,4,5;randomizer, tr3;Randomize Levels, Secrets, Items, Start, Enemies, Always Ammoless and Unarmed, No Unarmed level items

@@ -1,0 +1,11 @@
+# Created on each player's PC by the app - never upload these
+saves/
+config.json
+stats.json
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Private / unreleased game data (Dronex is not public yet)
+dronex/
