@@ -1,4 +1,12 @@
-# TR Challenges
+<p align="center">
+  <img src="docs/images/title.png" alt="TR Challenges - main menu" width="420">
+</p>
+
+<h1 align="center">TR Challenges</h1>
+
+<p align="center">
+  <a href="../../releases/latest"><b>⬇ Download the latest version</b></a>
+</p>
 
 **Stream challenge games for Tomb Raider.** Play Bingo, Ascend, Summit and Rush with 360+ ready-made tasks across TR1–TR5, built for streaming with OBS and controlled entirely from the numpad while your game stays in focus.
 
@@ -28,6 +36,35 @@
 | **Rush** | Race the clock. Pick one of three tasks, complete it, get three new ones. Set the time (0:30–6:00) and the number of goals. |
 
 The full rules are in the app: **main menu → Rulebook**.
+
+---
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/images/title.png" width="400"><br><sub>Main Title: Welcome to the game!</sub></td>
+    <td align="center"><img src="docs/images/options.png" width="400"><br><sub>Game setup: size, difficulties and tags</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/images/bingo.png" width="400"><br><sub>Bingo: Sample grid</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/images/ascend.png" width="400"><br><sub>Ascend with the notes panel</sub></td>
+    <td align="center"><img src="docs/images/ascend2.png" width="400"><br><sub>Ascend a few floors up</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/images/summit.png" width="400"><br><sub>Summit: the pyramid</sub></td>
+    <td align="center"><img src="docs/images/summit2.png" width="400"><br><sub>Summit, a few floors up</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/images/rush.png" width="400"><br><sub>Rush: pick one of three tasks</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/images/task.png" width="400"><br><sub>Task editor</sub></td>
+    <td align="center"><img src="docs/images/stats.png" width="400"><br><sub>Stats and win-rate graph</sub></td>
+  </tr>
+</table>
 
 ---
 
